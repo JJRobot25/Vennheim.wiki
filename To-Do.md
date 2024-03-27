@@ -7,7 +7,7 @@
 ## Features
 - Ketchup & Mayonnaise cobble gen
 - Shungite? (from lava + ink) -> coal -> graphite -> diamond
-- Lapis automation
+- Lapis automation (lazurite?)
 
 ## Update
 - 
