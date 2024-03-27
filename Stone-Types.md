@@ -1,3 +1,5 @@
+In Vennheim, all stone types and ores are automatable! Here's how:
+## Stone Types
 ![Cobble Gen](https://github.com/JJRobot25/Vennheim/blob/main/cobblegen.png)
 
 From left to right:
@@ -20,3 +22,13 @@ From left to right:
 - Mayonnaise -> ???
 - Frying Oil?
 - Ink?
+
+## Ores
+All simple ores can be crushed from the stone types above:
+- Ochrum -> Gold
+- Crimsite -> Iron
+- Veridium -> Copper?
+- Asurine -> Zinc?
+
+- ??? -> Coal
+- Lazurite -> Lapis Lazuli
