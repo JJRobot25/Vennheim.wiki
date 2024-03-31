@@ -1,12 +1,11 @@
 ## Mods
-- Generator
-- CobbleGen
 - Lets Do Meadow
 - Create Unbreakable Tools
+- Drawers
 
 ## Features
 - Ketchup & Mayonnaise cobble gen
-- Shungite? (from lava + ink) -> coal -> graphite -> diamond
+- Coal -> graphite -> diamond
 - Lapis automation (lazurite?)
 
 ## Update
