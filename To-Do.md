@@ -1,12 +1,11 @@
 ## Mods
-- Lets Do Meadow
-- Create Unbreakable Tools
-- Drawers
+- ~~Lets Do Meadow~~
 
 ## Features
-- Ketchup & Mayonnaise cobble gen
 - Coal -> graphite -> diamond
 - Lapis automation (lazurite?)
+- New drawer upgrade recipes
+- CUT new recipe + delete items
 
 ## Update
 - 
