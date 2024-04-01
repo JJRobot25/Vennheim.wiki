@@ -5,7 +5,7 @@
 - Coal -> graphite -> diamond
 - Lapis automation (lazurite?)
 - New drawer upgrade recipes
-- CUT new recipe + delete items
+- Finish netherite line
 
 ## Update
 - 
