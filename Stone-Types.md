@@ -18,8 +18,8 @@ From left to right:
 - Blue Mastic Resin -> Asurine
 - Purple Mastic Resin -> Abyssal Stone
 
-- Ketchup  -> ???
-- Mayonnaise -> ???
+- Ketchup  -> Rhyolite
+- Mayonnaise -> Schist
 - Frying Oil?
 - Ink?
 
@@ -30,5 +30,13 @@ All simple ores can be crushed from the stone types above:
 - Veridium -> Copper?
 - Asurine -> Zinc?
 
-- ??? -> Coal
-- Lazurite -> Lapis Lazuli
+- Schist -> Coal, ?
+- Lazurite -> Lapis Lazuli?
+
+
+
+| Water     | Cobblestone |          |
+|-----------|-------------|----------|
+| Chocolate | Scoria      |          |
+| Honey     | Limestone   |          |
+| Garnish   | Calcite     | Bonemeal |
