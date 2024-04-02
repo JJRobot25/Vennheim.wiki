@@ -53,3 +53,5 @@ All simple ores can be crushed from the stone types above:
 | Purple Mastic Resin | Abyssal Stone     |          |
 | Mayonnaise          | Schist            |          |
 | Ketchup             | Rhyolite          |          |
+| Frying Oil?         |                   |          |
+| Ink?                |                   |          |
