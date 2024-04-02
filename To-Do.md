@@ -1,18 +1,21 @@
 ## Mods
 - ~~Lets Do Meadow~~
+- Spelunkery
 
 ## Features
 - Coal -> graphite -> diamond
 - Lapis automation (lazurite?)
 - New drawer upgrade recipes
-- Finish netherite line (super dissolver (& gold?))
+- Finish netherite line
+    - super dissolver (with Spelunkery stuff?)
+   -  gold?
 - Add textures for:
     - super_dissolver_dust
     - dirty_super_dissolver_dust
     - failed_netherite_ingot
 
 ## Update
-- 
+- Wait for Ad Astra and Create: Bitterballen to update
 
 ## Remove
 - 
