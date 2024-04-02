@@ -35,8 +35,21 @@ All simple ores can be crushed from the stone types above:
 
 
 
-| Water     | Cobblestone |          |
-|-----------|-------------|----------|
-| Chocolate | Scoria      |          |
-| Honey     | Limestone   |          |
-| Garnish   | Calcite     | Bonemeal |
+|                     | Stone Type        |          |
+|---------------------|-------------------|----------|
+| Water               | Cobblestone       |          |
+| Chocolate           | Scoria            |          |
+| Honey               | Limestone         |          |
+| Garnish             | Calcite           | Bonemeal |
+| Apple Cider         | Ochrum            | Gold     |
+| Peanut Oil          | Dripstone         | Clay     |
+| Cashew Mixture      | Endstone          | Thorium  |
+| Mastic Resin        | Tuff              |          |
+| Red Mastic Resin    | Crimsite          | Iron     |
+| Orange Mastic Resin | Ritualistic Stone |          |
+| Yellow Mastic Resin | Carnotite         |          |
+| Green Mastic Resin  | Veridium          |          |
+| Blue Mastic Resin   | Asurine           |          |
+| Purple Mastic Resin | Abyssal Stone     |          |
+| Mayonnaise          | Schist            |          |
+| Ketchup             | Rhyolite          |          |
