@@ -1,6 +1,5 @@
 ## Mods
 - ~~Lets Do Meadow~~
-- Spelunkery
 - Spectral Decorations
 
 ## Features
