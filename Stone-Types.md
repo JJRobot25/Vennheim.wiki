@@ -21,4 +21,3 @@ From left to right:
 | Mayonnaise          | Schist            |Coal (Clay)|
 | Ketchup             | Rhyolite          |Quartz (Iron|
 | Frying Oil          |Sandstone Lapis Ore| Lazurite |
-| Ink?                |                   |          |
