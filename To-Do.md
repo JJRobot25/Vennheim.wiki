@@ -16,6 +16,7 @@
 
 ## Update
 - Wait for Ad Astra and Create: Bitterballen to update
+- Also Create Fabric (REI hover over item crash bug)
 
 ## Remove
 - 
