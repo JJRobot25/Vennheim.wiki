@@ -4,3 +4,5 @@
 
 ## Automations
 - [Stone types](https://github.com/JJRobot25/Vennheim/wiki/Stone-Types)
+- [Diamond Automation](https://github.com/JJRobot25/Vennheim/wiki/Diamond-Automation)
+- [Netherite Automation](https://github.com/JJRobot25/Vennheim/wiki/Netherite-Automation)
