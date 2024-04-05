@@ -1,5 +1,3 @@
-In Vennheim, all stone types and ores are automatable! Here's how:
-## Stone Types
 ![Cobble Gen](https://github.com/JJRobot25/Vennheim/blob/main/cobblegen_new.png)
 
 From left to right:
@@ -7,8 +5,8 @@ From left to right:
 | Fluid               | Stone Type        | Crushed  |
 |---------------------|-------------------|----------|
 | Water               | Cobblestone       | Gravel   |
-| Chocolate           | Scoria            | Crushed Salt |
-| Honey               | Limestone         |          |
+| Chocolate           | Scoria            |          |
+| Honey               | Limestone         |Crushed Salt|
 | Garnish             | Calcite           | Bonemeal |
 | Apple Cider         | Ochrum            | Gold     |
 | Peanut Oil          | Dripstone         | Clay     |
@@ -22,5 +20,5 @@ From left to right:
 | Purple Mastic Resin | Abyssal Stone     |Volatile Dust (Void Dust)|
 | Mayonnaise          | Schist            |Coal (Clay)|
 | Ketchup             | Rhyolite          |Quartz (Iron|
-| Frying Oil          |Sandstone Lapis Ore| Lapis    |
+| Frying Oil          |Sandstone Lapis Ore| Lazurite |
 | Ink?                |                   |          |
