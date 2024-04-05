@@ -1,6 +1,6 @@
 In Vennheim, all stone types and ores are automatable! Here's how:
 ## Stone Types
-![Cobble Gen](https://github.com/JJRobot25/Vennheim/blob/main/cobblegen.png)
+![Cobble Gen](https://github.com/JJRobot25/Vennheim/blob/main/cobblegen_new.png)
 
 From left to right:
 
