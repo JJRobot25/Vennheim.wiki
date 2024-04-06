@@ -5,7 +5,6 @@
 ## Features
 - Coal -> graphite -> diamond
 - Finish netherite line
-    - super dissolver (with Spelunkery stuff?) Drop sulfur, scoria dust and exotic material in water
    -  gold?
 - Add textures for:
     - super_dissolver_dust
