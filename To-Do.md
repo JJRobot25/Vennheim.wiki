@@ -4,8 +4,6 @@
 
 ## Features
 - Coal -> graphite -> diamond
-- Lapis automation (lazurite?)
-- New drawer upgrade recipes
 - Finish netherite line
     - super dissolver (with Spelunkery stuff?) Drop sulfur, scoria dust and exotic material in water
    -  gold?
@@ -16,7 +14,7 @@
 
 ## Update
 - Wait for Ad Astra and Create: Bitterballen to update
-- Also Create Fabric (REI hover over item crash bug)
+- ~~Also Create Fabric (REI hover over item crash bug)~~ REI replaced with EMI
 
 ## Remove
 - 
