@@ -6,6 +6,7 @@
 - FRIKANDELBROOOODJEE
 - Omelet?
 - Gigachad & Sigma tools?
+- Donut of Doom
 
 ## Update
 - Wait for Ad Astra and Create: Bitterballen to update
