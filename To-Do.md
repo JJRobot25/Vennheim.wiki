@@ -5,6 +5,7 @@
 ## Features
 - FRIKANDELBROOOODJEE
 - Omelet?
+- Gigachad & Sigma tools?
 
 ## Update
 - Wait for Ad Astra and Create: Bitterballen to update
