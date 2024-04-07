@@ -22,4 +22,5 @@ From left to right:
 | Ketchup             | Rhyolite          |Quartz (Iron|
 | Frying Oil          |Sandstone Lapis Ore| Lazurite |
 
-Tip: All stone types here can be made in the generator (with buckets)
+Tip: All stone types above can be made in the generator!
+![Active Generator](https://github.com/JJRobot25/Vennheim/blob/main/generator_active.png)
