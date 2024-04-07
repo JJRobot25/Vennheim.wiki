@@ -3,13 +3,7 @@
 - Spectral Decorations
 
 ## Features
-- Coal -> graphite -> diamond
-- Finish netherite line
-   -  gold?
-- Add textures for:
-    - super_dissolver_dust
-    - dirty_super_dissolver_dust
-    - failed_netherite_ingot
+
 
 ## Update
 - Wait for Ad Astra and Create: Bitterballen to update
