@@ -1,6 +1,6 @@
 ## Mods
 - ~~Lets Do Meadow~~
-- Spectral Decorations
+- Spectral Decorations?
 
 ## Features
 - FRIKANDELBROOOODJEE
