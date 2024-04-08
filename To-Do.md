@@ -3,6 +3,8 @@
 - Spectral Decorations?
 - Carpet stairs
 - Vert slabs
+- Deco blocks
+- Suppl
 
 
 ## Features
