@@ -1,6 +1,8 @@
 ## Mods
 - ~~Lets Do Meadow~~
 - Spectral Decorations?
+- Carpet stairs
+- Vert slabs
 
 
 ## Features
