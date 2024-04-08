@@ -5,6 +5,9 @@
 - Vert slabs
 - Deco blocks
 - Suppl
+- Trinkets
+- Backpacks (Inmis)
+- You've Goat to be Kidding Me?
 
 
 ## Features
