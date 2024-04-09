@@ -18,7 +18,7 @@
 
 ## Update
 - Wait for Ad Astra and Create: Bitterballen to update
-- ~~Also Create Fabric (REI hover over item crash bug)~~ REI replaced with EMI
+- ~~Also Create Fabric (REI hover over item crash bug)~~ ~~REI replaced with EMI~~ Create Fabric updated! Replace EMI with REI?
 
 ## Remove
 - 
