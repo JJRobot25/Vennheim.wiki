@@ -2,7 +2,7 @@
 - ~~Lets Do Meadow~~
 - Spectral Decorations?
 - Carpet stairs
-- Vert slabs
+- CC+
 - Deco blocks
 - Suppl
 - Trinkets
