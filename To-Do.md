@@ -1,6 +1,7 @@
 ## Mods
 - ~~Lets Do Meadow~~
-- 
+- Add Amendments
+- Remove carpet stairs (amendments does that too)
 
 ## Features
 - FRIKANDELBROOOODJEE
