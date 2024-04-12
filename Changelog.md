@@ -8,3 +8,8 @@ Initial upload
 - Addes Supplementaries, Supp Squared and Decorative Blocks
 - Added Create: Copycats+
 - Added Carpeted Stairs & Slabs
+
+# 1.1.1
+- Removed Carpeted Stairs & Slabs
+- Added Amendments
+- 
