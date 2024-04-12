@@ -1,7 +1,6 @@
 ## Mods
 - ~~Lets Do Meadow~~
-- Add Amendments
-- Remove carpet stairs (amendments does that too)
+- Create: Bells & Whistles
 
 ## Features
 - FRIKANDELBROOOODJEE
