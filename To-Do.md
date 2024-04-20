@@ -1,11 +1,7 @@
 ## Mods
 - ~~Lets Do Meadow~~
-- Create: Bells & Whistles
-- Create: Interiors
-- Create: Numismatics
-- Bucket'Em
-- Icarus?
 - ~~NEEPMeat is cool, but prob won't add~~
+- 
 
 ## Features
 - FRIKANDELBROOOODJEE
