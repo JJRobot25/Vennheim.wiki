@@ -25,6 +25,7 @@ Initial upload
 # 0.3.0
 - Added Sigma & Gigachad Mod
 - Added Sigma ore automation
+- Added ice to generator (cryo fuel + water)
 - Removed Separated Leaves
 - Removed ProbeJS
 - Removed stupid Terralith message
