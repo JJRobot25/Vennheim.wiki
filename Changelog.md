@@ -21,3 +21,10 @@ Initial upload
 - Added Create: Numismatics
 - Updated mods
 - Downgraded Ad Astra, wait for fully updated version (if it ever comes)
+
+# 0.3.0
+- Added Sigma & Gigachad Mod
+- Added Sigma ore automation
+- Removed Separated Leaves
+- Removed ProbeJS
+- Removed stupid Terralith message
