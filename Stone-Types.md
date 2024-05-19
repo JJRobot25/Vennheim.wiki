@@ -22,6 +22,8 @@ From left to right:
 | Ketchup             | Rhyolite          |Quartz (Iron|
 | Frying Oil          |Sandstone Lapis Ore| Lazurite |
 
+If you want ice, try water with cryo fuel!
+
 <!--haha comment go--> <br><br> <!--rrrrrrrrr-->
 
 Tip: All stone types above can be made in the generator!
