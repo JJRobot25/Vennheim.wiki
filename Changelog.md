@@ -24,8 +24,9 @@ Initial upload
 
 # 0.3.0
 - Added Sigma & Gigachad Mod
-- Added Sigma ore automation
+- Added temporary Sigma ore automation (will become more balanced)
+- Added a mod to remove stupid Terralith message
 - Added ice to generator (cryo fuel + water)
 - Removed Separated Leaves
 - Removed ProbeJS
-- Removed stupid Terralith message
+- Renamed main datapack namespace to `vennheim`
