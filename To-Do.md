@@ -1,6 +1,7 @@
 ## Mods
 - ~~Lets Do Meadow~~
 - ~~NEEPMeat is cool, but prob won't add~~
+- Fancymenu
 
 ## Features
 - FRIKANDELBROOOODJEE
