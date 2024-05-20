@@ -30,3 +30,9 @@ Initial upload
 - Removed Separated Leaves
 - Removed ProbeJS
 - Renamed main datapack namespace to `vennheim`
+
+# 0.4.0
+- Added Animal Feeding Trough
+- Added Consistency Plus
+- Updated ImmediatelyFast and Amendments
+- 
